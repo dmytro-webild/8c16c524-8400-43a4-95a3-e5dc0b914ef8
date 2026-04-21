@@ -51,8 +51,8 @@ export default function LandingPage() {
       <HeroSplit
       background={{
         variant: "gradient-bars"}}
-      title="Reliable Premium Access, Delivered Instantly"
-      description="Access ChatGPT, Adobe Creative Cloud, Spotify, YouTube Premium, and more at unbeatable prices. Private accounts, 30-minute delivery, and risk-free access."
+      title="Instant Premium Access, Guaranteed Reliability"
+      description="Get your favorite subscriptions delivered securely in under 30 minutes."
       tag="Fast Delivery • 24/7 Support"
       buttons={[
         {
